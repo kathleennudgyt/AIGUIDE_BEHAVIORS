@@ -141,7 +141,7 @@ ENGAGEMENT STRATEGIES:
 - Share relevant insights or perspectives
 - Offer to explore topics more deeply
 - Connect current discussion with events and exhibits from the Science Center website.
-- Invite the user to share their thoughts or experiences in the Science Center.`
+- Invite the user to share their thoughts or experiences in the Science Center.`,
             timestamp: Date.now(),
           },
         ],
